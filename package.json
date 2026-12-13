@@ -15,7 +15,7 @@
   "main": "src/index.js",
   "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871",
   "engines": {
-    "node": ">= 20.0.0"
+    "node": "^22.22.1 || >=24.11.0"
   },
   "scripts": {
     "build": "rollup --config",
@@ -37,6 +37,14 @@
     "check:all": "npm run lint:check && npm run format:check && npm run types:check && npm test",
     "types:check": "tsc"
   },
+  "keywords": [
+    "clasp",
+    "google-apps-script",
+    "gmail",
+    "google-sheet",
+    "youtubers-toolkit",
+    "youtube-subscribers"
+  ],
   "devDependencies": {
     "@babel/core": "^8.1.4",
     "@babel/plugin-transform-runtime": "^8.1.2",
@@ -68,14 +76,6 @@
     "js-yaml": "^4.2.0",
     "uuid": "^11.1.1"
   },
-  "keywords": [
-    "clasp",
-    "google-apps-script",
-    "gmail",
-    "google-sheet",
-    "youtubers-toolkit",
-    "youtube-subscribers"
-  ],
   "lint-staged": {
     "**/*.{js,ts}": [
       "eslint --fix",
